@@ -42,6 +42,6 @@
     $podmet = ["Morče ", "Křeček ", "Sova ", "Kočka ", "Myš "];
     $prisudek = ["jí ", "vidí ", "nese ", "hází ", "koulí "];
     $predmet = ["míč.", "jablko.", "batoh.", "obraz.", "balón."];
-    echo $podmet[rand(0, 4)],"b ", $prisudek[rand(0, 4)], $predmet[rand(0, 4)];
+    echo $podmet[rand(0, 4)], $prisudek[rand(0, 4)], $predmet[rand(0, 4)];
     
 ?>
